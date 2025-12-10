@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: black;
+  color: white;
+  font-family: 'Courier New', monospace;
+  /* font-family: 'Cormorant Garamond', serif; */
+  /* font-family: 'ITC Benguiat', serif; */
+  overflow-x: hidden;
+}
+
+/* body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: linear-gradient(to bottom, #8B0000, #000000); 
+  color: white;
+  font-family: 'Courier New', monospace;
+} */

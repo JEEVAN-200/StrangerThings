@@ -1,0 +1,150 @@
+.hawkins-container {
+  min-height: 100vh;       /* page grows as needed */
+  padding: 80px 20px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background: linear-gradient(
+    to bottom,
+    #460d0d 0%,    
+    #0e0e0e 30%,     
+    #000 100%        
+  );
+}
+
+/* TITLE */
+/* .st-title {
+  font-size: 4rem;
+  color: #e50914;
+  text-shadow: 0 0 20px rgba(255, 0, 0, 0.7);
+  margin-bottom: 10px;
+  } */
+  .st-title {
+    /* font-size: clamp(32px, 5vw, 60px); */
+    font-size: 80px;
+     text-align: center;
+  letter-spacing: 4px;
+  text-shadow: 0 0 10px red;
+  margin-bottom: 10px;
+}
+/* SUB-TEXT */
+.sub-text {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 40px;
+  color: #ccc;
+  padding-top: 40px;
+  padding-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+/* NAV BUTTONS */
+.nav-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 60px;
+  
+}
+
+.nav-btn {
+  padding: 12px 25px;
+  border-radius: 8px;
+  border: 2px solid #444;
+  background: #111;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: 'Courier New', monospace;
+}
+
+.nav-btn:hover {
+  box-shadow: 0 0 70px rgba(229, 90, 20, 0.6);
+}
+
+.nav-btn.active {
+  border-color: #e50914;
+  color: #ffffff;
+  background-color: #e50914;
+  
+}
+
+/* CONTENT BOX */
+.content-box {
+  max-width: 900px;
+  margin: 0 auto;
+  background: rgba(20, 20, 20, 0.9);
+  padding: 40px;
+  border-radius: 16px;
+  border: 1px solid #444;
+  margin-bottom: 80px; /* adds scroll space */
+}
+
+.content-box h2 {
+  color: #e50914;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+.content-box p {
+  /* color: #e50914; */
+  font-size: 17px;
+  margin-bottom: 40px;
+}
+
+/* GRID BOX */
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.info-card {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #333;
+}
+
+.info-card h3 {
+  color: #e50914;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding-top: 30px;
+  color: #777;
+  font-size: 15px;
+}
+/* Upside Down toggle button */
+.upside-btn {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  background: black;
+  color: red;
+  border: 2px solid red;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  z-index: 10;
+}
+
+.upside-btn:hover {
+  background: red;
+  color: black;
+  transform: scale(1.05);
+}
+
+/* Flip the entire page */
+.flip-mode {
+  transform: rotate(180deg);
+  transition: transform 0.8s ease-in-out;
+  transform-origin: center;
+}
+
