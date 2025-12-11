@@ -8,12 +8,11 @@ const AlphabetWall = () => {
     setSelectedText("");
     setActiveLetter(null);
   }
-  // Track which bulb should glow
   const [activeLetter, setActiveLetter] = useState(null);
 
   const handleClick = (letter) => {
     setActiveLetter(letter);
-    setSelectedText((prev) => prev + letter); // Append letters one after one
+    setSelectedText((prev) => prev + letter); 
   };
 
   return (

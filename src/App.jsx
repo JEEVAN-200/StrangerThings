@@ -4,7 +4,6 @@ import "./App.css";
 import Hawkins from "./Hawkins.jsx";
 
 
-// ------------------- MAIN HOME PAGE -------------------
 export function RealHome() {
   const navigate = useNavigate();
 
@@ -27,12 +26,10 @@ export function RealHome() {
 }
 
 
-// ------------------- APP ROUTING -------------------
 export default function App() {
   return (
     <Routes>
       <Route path="/" element={<RealHome />} />
-      {/* <Route path="/home" element={<Home />} /> */}
       <Route path="/hawkins" element={<Hawkins />} />
     </Routes>
   );

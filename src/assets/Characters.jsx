@@ -31,27 +31,27 @@ export default function Characters() {
     {
       name: "Max Mayfield",
       img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH4VPp-0Ega4y-wWIauh15c33YlkLZH-YInA&s",
-      desc: "Quiet and sensitive. Has a mysterious connection to the Upside Down."
+      desc: "Max Mayfield is a tough, independent, and emotionally resilient member of the Stranger Things group."
     },
     {
       name: "Steve Harrington",
-      img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkVRbnZbv3ir-lz-4bn_PmiiNnBnjafyG8Cg&s",
-      desc: "Quiet and sensitive. Has a mysterious connection to the Upside Down."
+      img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlqI7G0qfQGuDsBUScEdsaOXH1kGyExgNqgg&s" ,
+      desc: "Steve Harrington is a charming, brave, and protective hero who grows from a high-school cool kid into a reliable leader."
     },
     {
       name: "Hopper",
       img: "https://hips.hearstapps.com/hmg-prod/images/hopper-stranger-things-3-1562101073.jpg?crop=0.5xw:1xh;center,top&resize=1200:*",
-      desc: "Quiet and sensitive. Has a mysterious connection to the Upside Down."
+      desc: "Jim Hopper is a tough, protective, and deeply determined sheriff who will go to any length to safeguard the people he loves."
     },
     {
       name: "Nancy Wheeler",
       img: "https://i.pinimg.com/736x/44/d2/1a/44d21a76c93731753573646847634d17.jpg",
-      desc: "Quiet and sensitive. Has a mysterious connection to the Upside Down."
+      desc: "Nancy Wheeler is a smart, determined, and fearless investigator who relentlessly pursues the truth in Stranger Things."
     },
     {
-      name: "Steve Harrington",
+      name: "Jonathan Byers",
       img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvRpk-uOmUzLmCymYLyLb-KhFTnCGbrnY7LA&s",
-      desc: "Quiet and sensitive. Has a mysterious connection to the Upside Down."
+      desc: "Jonathan Byers is a quiet, thoughtful, and observant character who faces danger with resilience and loyalty to his family."
     }
   ];
 
