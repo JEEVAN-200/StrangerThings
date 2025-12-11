@@ -1,7 +1,4 @@
 .st-wall {
-  background-image: url("https://i.pinimg.com/736x/16/86/40/16864097b840d90e1aaff42ebc01dd80.jpg");
-  background-size: cover;
-  background-position: center;
   padding: 60px 20px;
   min-height: 95vh;
 }
@@ -39,8 +36,9 @@
       0 0 10px rgb(255, 0, 0),
       0 0 20px rgb(249, 0, 0),
       0 0 35px red;
-    border: 3px solid #ff6666;  
+  border: 3px solid #ff6666;  
 }
+
 
 .wall-letter {
   font-size: 42px;
